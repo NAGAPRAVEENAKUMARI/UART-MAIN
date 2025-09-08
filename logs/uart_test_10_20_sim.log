@@ -1,0 +1,202 @@
+# //  Questa Sim-64
+# //  Version 10.7c win64 Aug 18 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim -do "run.do" "+access" -sva -sv_seed random -wlf logs/uart_test_10_20.wlf -l logs/uart_test_10_20_sim.log -coverage work.uart work.tb_uart_top "+UVM_TESTNAME=uart_test_10_20" 
+# Start time: 10:55:42 on Sep 08,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.uart(fast__1)
+# Loading mtiUvm.uvm_pkg
+# Loading work.tb_uart_top_sv_unit(fast)
+# Loading work.tb_uart_top(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.uart_intf(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# Sv_Seed = 1940733790
+# do run.do
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: logs/uart_test_10_20.wlf
+#           File in use by: Admin  Hostname: DESKTOP-EGIEJHM  ProcessID: 12128
+#           Attempting to use alternate WLF file "logs/wlftm3n0k8".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: logs/uart_test_10_20.wlf
+#           Using alternate file: logs/wlftm3n0k8
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test uart_test_10_20...
+# UVM_INFO .\uart_testbench\uart_test_10_20.sv(18) @ 0: uvm_test_top [uart_test_10_20] --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               uart_test_10_20         -     @473 
+#   env                      uart_env                -     @480 
+#     agent                  uart_agent              -     @487 
+#       cov                  uart_cov                -     @633 
+#         analysis_imp       uvm_analysis_imp        -     @640 
+#       driv                 uart_driver             -     @603 
+#         rsp_port           uvm_analysis_port       -     @618 
+#         seq_item_port      uvm_seq_item_pull_port  -     @610 
+#       mon                  uart_mon                -     @626 
+#         ap_port            uvm_analysis_port       -     @649 
+#       seqr                 uart_sequencer          -     @494 
+#         rsp_export         uvm_analysis_export     -     @501 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @595 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+# --------------------------------------------------------------
+# 
+# UVM_INFO .\uart_testbench\uart_test_10_20.sv(19) @ 0: uvm_test_top [uart_test_10_20] --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               uart_test_10_20         -     @473 
+#   env                      uart_env                -     @480 
+#     agent                  uart_agent              -     @487 
+#       cov                  uart_cov                -     @633 
+#         analysis_imp       uvm_analysis_imp        -     @640 
+#       driv                 uart_driver             -     @603 
+#         rsp_port           uvm_analysis_port       -     @618 
+#         seq_item_port      uvm_seq_item_pull_port  -     @610 
+#       mon                  uart_mon                -     @626 
+#         ap_port            uvm_analysis_port       -     @649 
+#       seqr                 uart_sequencer          -     @494 
+#         rsp_export         uvm_analysis_export     -     @501 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @595 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+# --------------------------------------------------------------
+# 
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 0: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 0: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 0
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 261405: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = 4d,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 261405: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 262415: uvm_test_top.env.agent.driv [uart_driver] max=203,min=183
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 523815: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = b9, 	 Obtained data = b9
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 523815: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 523815: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 523815: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 523815: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 784225: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = c9,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 784225: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 785235: uvm_test_top.env.agent.driv [uart_driver] max= 80,min= 60
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 1046635: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 4f, 	 Obtained data = 4f
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 1046635: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 1046635: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 1046635: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 1046635: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 2
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 1307045: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = 85,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 1307045: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 1308055: uvm_test_top.env.agent.driv [uart_driver] max=166,min=146
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 1569455: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 92, 	 Obtained data = 92
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 1569455: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 1569455: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 1569455: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 1569455: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 3
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 1829865: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = e6,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 1829865: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 1830875: uvm_test_top.env.agent.driv [uart_driver] max=138,min=118
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 2092275: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 7c, 	 Obtained data = 7c
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 2092275: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 2092275: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 2092275: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 2092275: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 4
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 2352685: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = 58,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 2352685: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 2353695: uvm_test_top.env.agent.driv [uart_driver] max=165,min=145
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 2615095: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = a0, 	 Obtained data = a0
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 2615095: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 2615095: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 2615095: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 2615095: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 5
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 2875505: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = ed,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 2875505: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 2876515: uvm_test_top.env.agent.driv [uart_driver] max=155,min=135
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 3137915: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 95, 	 Obtained data = 95
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 3137915: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 3137915: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 3137915: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 3137915: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 6
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 3398325: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = b5,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 3398325: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 3399335: uvm_test_top.env.agent.driv [uart_driver] max= 26,min=  6
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 3660735: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = e, 	 Obtained data = e
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 3660735: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 3660735: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 3660735: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 3660735: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 7
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 3921145: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = b2,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 3921145: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 3922155: uvm_test_top.env.agent.driv [uart_driver] max= 60,min= 40
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 4183555: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 3b, 	 Obtained data = 3b
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 4183555: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 4183555: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 4183555: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 4183555: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 8
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 4443965: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = 12,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 4443965: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 4444975: uvm_test_top.env.agent.driv [uart_driver] max= 39,min= 19
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 4706375: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = 1b, 	 Obtained data = 1b
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 4706375: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 4706375: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(32) @ 4706375: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO .\uart_testbench\uart_driver.sv(33) @ 4706375: uvm_test_top.env.agent.driv [uart_driver] 	 Transaction No. = 9
+# UVM_INFO .\uart_testbench\uart_driver.sv(43) @ 4966785: uvm_test_top.env.agent.driv [uart_driver] 	 start = 1, 	 tx_data_in = 17,	 done_tx = 1
+# UVM_INFO .\uart_testbench\uart_driver.sv(44) @ 4966785: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::TX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(53) @ 4967795: uvm_test_top.env.agent.driv [uart_driver] max=172,min=152
+# UVM_INFO .\uart_testbench\uart_driver.sv(64) @ 5229195: uvm_test_top.env.agent.driv [uart_driver] 	 Expected data = a0, 	 Obtained data = a0
+# UVM_INFO .\uart_testbench\uart_driver.sv(67) @ 5229195: uvm_test_top.env.agent.driv [uart_driver] [TRANSACTION]::RX PASS
+# UVM_INFO .\uart_testbench\uart_driver.sv(68) @ 5229195: uvm_test_top.env.agent.driv [uart_driver] ---------------------------------------------
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 5229195: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   86
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [uart_driver]    80
+# [uart_test_10_20]     2
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 5229195 ps  Iteration: 64  Instance: /tb_uart_top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+add wave -position insertpoint sim:/tb_uart_top/intf/*
+# End time: 10:59:08 on Sep 08,2025, Elapsed time: 0:03:26
+# Errors: 0, Warnings: 3

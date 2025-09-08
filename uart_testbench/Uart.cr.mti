@@ -1,0 +1,81 @@
+C:/uart_testbench/uart_trans.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_trans.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Note: (vlog-2286) C:/uart_testbench/uart_trans.sv(3): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/uart_testbench/uart_intf.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_intf.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling interface uart_intf
+
+Top level modules:
+	--none--
+
+} {} {}} C:/uart_testbench/uart_sequence.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_sequence.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: C:/uart_testbench/uart_sequence.sv(3): Syntax error:  'uvm_sequencer' is not a type.
+
+} {3.0 4.0} {}} C:/uart_testbench/uart_agent.sv {0 {vlog -work work -vopt -sv -stats=none {C:\uart_testbench\uart_agent.sv}
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:\uart_testbench\uart_agent.sv(1): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+** Error: C:\uart_testbench\uart_agent.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/tb_uart_top.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/tb_uart_top.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Note: (vlog-2286) uart_trans.sv(3): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package tb_uart_top_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Compiling interface uart_intf
+-- Compiling module tb_uart_top
+
+Top level modules:
+	tb_uart_top
+
+} {} {}} C:/uart_testbench/uart_cov.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_cov.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:/uart_testbench/uart_cov.sv(2): near "uvm_subscriber": syntax error, unexpected IDENTIFIER.
+** Error: C:/uart_testbench/uart_cov.sv(2): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/uart_test.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_test.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:/uart_testbench/uart_test.sv(3): near "uvm_test": syntax error, unexpected IDENTIFIER.
+** Error: C:/uart_testbench/uart_test.sv(3): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/uart.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module uart
+
+Top level modules:
+	uart
+
+} {} {}} C:/uart_testbench/uart_env.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_env.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:/uart_testbench/uart_env.sv(3): near "uvm_env": syntax error, unexpected IDENTIFIER.
+** Error: C:/uart_testbench/uart_env.sv(3): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/uart_mon.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_mon.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:/uart_testbench/uart_mon.sv(1): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+** Error: C:/uart_testbench/uart_mon.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/uart_rx.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_rx.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module uart_rx
+
+Top level modules:
+	uart_rx
+
+} {} {}} C:/uart_testbench/uart_driver.sv {0 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_driver.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+** Error: (vlog-13069) C:/uart_testbench/uart_driver.sv(3): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+** Error: C:/uart_testbench/uart_driver.sv(3): Error in class extension specification.
+
+} {3.0 5.0} {}} C:/uart_testbench/uart_tx.sv {1 {vlog -work work -vopt -sv -stats=none C:/uart_testbench/uart_tx.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module uart_tx
+
+Top level modules:
+	uart_tx
+
+} {} {}}
